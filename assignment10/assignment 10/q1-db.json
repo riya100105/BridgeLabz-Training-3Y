@@ -1,0 +1,34 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Wireless Mouse",
+      "price": 599,
+      "image": "https://placehold.co/120x90?text=Mouse"
+    },
+    {
+      "id": 2,
+      "name": "Mechanical Keyboard",
+      "price": 2499,
+      "image": "https://placehold.co/120x90?text=Keyboard"
+    },
+    {
+      "id": 3,
+      "name": "Bluetooth Headphones",
+      "price": 1799,
+      "image": "https://placehold.co/120x90?text=Headphones"
+    },
+    {
+      "id": 4,
+      "name": "USB-C Hub",
+      "price": 999,
+      "image": "https://placehold.co/120x90?text=USB+Hub"
+    },
+    {
+      "id": 5,
+      "name": "HD Webcam",
+      "price": 1499,
+      "image": "https://placehold.co/120x90?text=Webcam"
+    }
+  ]
+}

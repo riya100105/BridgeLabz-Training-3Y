@@ -1,0 +1,83 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Aarav"
+    },
+    {
+      "id": 2,
+      "name": "Diya"
+    },
+    {
+      "id": 3,
+      "name": "Kabir"
+    },
+    {
+      "id": 4,
+      "name": "Meera"
+    },
+    {
+      "id": 5,
+      "name": "Ishaan"
+    }
+  ],
+  "orders": [
+    {
+      "id": 1,
+      "item": "Mouse",
+      "total": 599
+    },
+    {
+      "id": 2,
+      "item": "Keyboard",
+      "total": 2499
+    },
+    {
+      "id": 3,
+      "item": "Webcam",
+      "total": 1499
+    },
+    {
+      "id": 4,
+      "item": "USB Hub",
+      "total": 999
+    },
+    {
+      "id": 5,
+      "item": "Headphones",
+      "total": 1799
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "Wireless Mouse",
+      "price": 599,
+      "image": "https://placehold.co/120x90?text=Mouse"
+    },
+    {
+      "id": 2,
+      "name": "Mechanical Keyboard",
+      "price": 2499,
+      "image": "https://placehold.co/120x90?text=Keyboard"
+    },
+    {
+      "id": 3,
+      "name": "Bluetooth Headphones",
+      "price": 1799,
+      "image": "https://placehold.co/120x90?text=Headphones"
+    },
+    {
+      "id": 4,
+      "name": "USB-C Hub",
+      "price": 999,
+      "image": "https://placehold.co/120x90?text=USB+Hub"
+    },
+    {
+      "id": 5,
+      "name": "HD Webcam",
+      "price": 1499,
+      "image": "https://placehold.co/120x90?text=Webcam"
+    }
+  ]
+}
