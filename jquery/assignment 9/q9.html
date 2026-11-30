@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Q9 - Multi-jQuery Widgets</title>
+<style>body{font-family:Arial;margin:25px}.widget{display:inline-block;padding:18px;margin:8px;background:#eef2fa;border-radius:8px}.widget.active{outline:3px solid #2457c5}.carousel-item{display:none;padding:20px;background:#e4f7e9}.carousel-item:first-child{display:block}button{padding:9px;margin:5px}.modal{display:none;position:fixed;inset:0;background:#0008;align-items:center;justify-content:center}.modal-content{background:white;padding:25px;border-radius:10px;max-width:350px}</style>
+<!-- Load jQuery 1 first, then jQuery 2; each is assigned its own variable with noConflict(). -->
+<script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
+<script>var jqV1 = jQuery.noConflict(true);</script>
+<script src="https://code.jquery.com/jquery-2.2.4.min.js"></script>
+<script>var jqV2 = jQuery.noConflict(true);</script>
+<script src="q9.js" defer></script></head>
+<body><h1>Dashboard Widgets</h1><p>jQuery versions: <span id="versions"></span></p>
+<section><div class="widget" data-tip="Summary of recent activity">Overview Widget</div><div class="widget" data-tip="Your saved tasks and reminders">Tasks Widget</div><div class="widget" data-tip="Reports and performance charts">Reports Widget</div><div class="widget" data-tip="Account preferences and settings">Settings Widget</div><div class="widget" data-tip="Help and support resources">Help Widget</div></section>
+<h2>Carousel (jQuery version 1)</h2><div id="carousel"><div class="carousel-item">Slide 1 - Welcome</div><div class="carousel-item">Slide 2 - Your Dashboard</div><div class="carousel-item">Slide 3 - Recent Updates</div></div>
+<button id="notify">Show Notification (jQuery version 2)</button>
+<div class="modal" id="modal"><div class="modal-content"><h2>Notification</h2><p>You have a new dashboard update.</p><button id="closeModal">Close</button></div></div>
+</body></html>

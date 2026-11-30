@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Q10 - Registration Validation</title>
+<style>body{font-family:Arial;margin:30px;background:#f5f7fb}.form-box{max-width:450px;padding:24px;background:white;border-radius:10px}label{display:block;margin-top:12px}input{display:block;width:95%;padding:10px;margin-top:5px;border:1px solid #aaa;border-radius:5px}button{padding:10px 16px;margin-top:16px;background:#2457c5;color:white;border:0;border-radius:5px}#result{margin-top:15px}.invalid{border:2px solid red!important}.valid{border:2px solid green!important}</style>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script><script src="q10.js" defer></script></head>
+<body><main class="form-box"><h1>Create Account</h1><form id="registrationForm" novalidate>
+<label for="name">Name</label><input id="name" type="text" placeholder="Your full name">
+<label for="email">Email</label><input id="email" type="email" placeholder="name@example.com">
+<label for="password">Password</label><input id="password" type="password" placeholder="At least 8 characters">
+<button type="submit">Register</button></form><p id="result" aria-live="polite"></p></main></body></html>

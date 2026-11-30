@@ -1,0 +1,8 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Q6 - Event Subscription</title>
+<style>body{font-family:Arial;margin:30px;max-width:650px}.topic{padding:10px;margin:7px;background:#f1f4fa;border-radius:6px}.topic button{float:right}.success{padding:10px;background:#e1f6e7;color:#17652d;margin:10px 0}input,button{padding:9px;margin:4px}</style>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script><script src="q6.js" defer></script></head>
+<body><h1>Event Subscription Panel</h1><p id="status">Notifications are currently disabled.</p><button id="subscribe">Subscribe</button><button id="unsubscribe">Unsubscribe</button>
+<h2>Topics</h2><div id="topics"><div class="topic"><span>Product Updates</span> <button class="remove">Remove</button></div><div class="topic"><span>Weekly Newsletter</span> <button class="remove">Remove</button></div><div class="topic"><span>Special Offers</span> <button class="remove">Remove</button></div><div class="topic"><span>Events</span> <button class="remove">Remove</button></div><div class="topic"><span>Learning Tips</span> <button class="remove">Remove</button></div></div>
+<input id="newTopic" type="text" placeholder="New topic"><button id="addTopic">Add Topic</button><div id="messages" aria-live="polite"></div>
+</body></html>
